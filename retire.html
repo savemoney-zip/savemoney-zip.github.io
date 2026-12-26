@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>퇴직금 계산기 · 실업급여(구직급여) 계산기 · 중도퇴사 연말정산 체크리스트 | 세이브머니</title>
+<meta name="description" content="입사일과 최근 3개월 급여로 법정 퇴직금을 계산하고, 만 나이·고용보험 가입기간·월평균 급여로 2026·2027년 실업급여(구직급여) 예상 수령액을 계산해 보세요. 2027년 최저임금 10,700원, 구직급여 상한·하한, 중도퇴사 연말정산 체크리스트까지 무료·가입 없음.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0E5A43">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="세이브머니 계산기">
+<meta property="og:title" content="퇴직금 계산기 · 실업급여(구직급여) 계산기 · 중도퇴사 연말정산 체크리스트">
+<meta property="og:description" content="퇴직금과 실업급여, 2026년 12월 31일 퇴사와 2027년 1월 1일 퇴사로 달라지는 금액까지 바로 계산하고 비교해 보세요.">
+<link rel="canonical" href="https://rlawlsah9445-star.github.io/retire.html">
+<meta property="og:url" content="https://rlawlsah9445-star.github.io/retire.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230E5A43'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='%23FBF6EC'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "세이브머니 퇴직금·실업급여 계산기",
+      "url": "https://rlawlsah9445-star.github.io/retire.html",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "ko-KR",
+      "description": "근로기준법 평균임금 산정식으로 법정 퇴직금을 계산하고, 고용보험법의 1일 구직급여(상·하한 적용)와 연령·가입기간별 소정급여일수로 실업급여 예상 수령액을 계산하는 무료 웹 도구입니다.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "publisher": { "@type": "Organization", "name": "세이브머니" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "퇴직금은 얼마나 다녀야 받을 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "계속근로기간이 1년 이상이고 4주를 평균하여 1주간 소정근로시간이 15시간 이상이면 법정 퇴직금 대상입니다(근로자퇴직급여 보장법 제4조·제8조). 1년 이상이면 계속근로기간 1년에 대하여 30일분 이상의 평균임금을 지급해야 하고, 1년이 넘는 기간은 일수에 비례해 계산합니다. 퇴직금은 퇴직일부터 14일 이내에 지급해야 합니다(같은 법 제9조)." }
+        },
+        {
+          "@type": "Question",
+          "name": "퇴직금 계산에 상여금과 연차수당도 들어가나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "들어갑니다. 퇴직 전 3개월 임금총액에 퇴직 전 12개월 동안 지급받은 연간 상여금 전액의 3/12과, 퇴직 전 1년간 실제로 지급받은 연차휴가수당의 3/12을 더한 뒤 그 3개월의 총일수(89~92일)로 나누어 1일 평균임금을 구합니다. 퇴사하면서 비로소 받는 잔여 연차수당은 퇴직 전에 지급된 임금이 아니므로 제외됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "평균임금이 통상임금보다 낮으면 퇴직금은 어떻게 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "근로기준법 제2조 제2항에 따라 평균임금보다 통상임금이 높으면 통상임금을 평균임금으로 보아 퇴직금을 계산합니다. 이 계산기는 선택 입력란에 1일 통상임금을 넣으면 평균임금과 비교해 더 높은 금액을 기준으로 계산합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "2026년 12월 퇴사와 2027년 1월 퇴사는 실업급여가 얼마나 다른가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "구직급여 하한액은 이직일 당시 최저임금의 80%에 1일 소정근로시간을 곱해 정합니다. 2026년 이직자는 최저임금 10,320원 기준으로 8시간 하한액 66,048원, 상한액 68,100원(기초일액 상한 113,500원의 60%)입니다. 2027년 이직자는 최저임금 10,700원 기준으로 하한액이 68,480원으로 올라, 현행 시행령 상한액 68,100원보다 380원 높아집니다. 고용보험법 제46조 제2항에 따라 계산액이 하한액보다 낮으면 하한액을 지급하므로, 2027년 이직한 1일 8시간 근로자는 68,480원을 받습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "2027년 실업급여 상한액 70,568원은 확정된 금액인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 고용노동부는 2026년 9월 22일 구직급여 상한액을 하한액에 연동하는 내용의 고용보험법 시행령 일부개정령안(공고 제2026-446호)을 입법예고했습니다. 안대로면 기초일액 상한이 최저임금×8시간×1.374로 바뀌어 2027년 상한액은 70,568원(계산값)이 되지만, 2026년 12월 21일 기준 공포 전입니다. 확정 지급액은 공포된 시행령과 부칙을 고용24나 고용노동부 상담센터 1350에서 확인해야 합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "실업급여 주 6일 지급은 2027년부터 시작되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아직 확정되지 않았습니다. 고용보험법 일부개정법률안(대안, 의안번호 2223756)은 2026년 11월 30일 국회 소관위원회와 12월 8일 법제사법위원회를 통과했지만 2026년 12월 21일 기준 본회의 표결 전입니다. 통과되면 부칙에 따라 2027년 4월 1일 이후 이직한 근로자부터 매주 1일을 제외하고 지급하며, 총 지급액과 소정급여일수(120~270일)는 그대로입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "중도퇴사하면 연말정산은 어떻게 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "회사는 퇴직하는 달의 급여를 지급할 때 그해 1월 1일부터 퇴직일까지의 근로소득으로 연말정산을 합니다(소득세법 제137조). 퇴사 전에 소득·세액공제신고서를 내지 않으면 기본공제 본인분과 표준세액공제 13만 원만 반영됩니다. 같은 해에 재취업하면 전 직장의 근로소득 원천징수영수증을 새 회사에 제출해 다음 해 2월 새 회사가 합산 정산하고(제138조), 재취업하지 않았다면 다음 해 5월 1일부터 5월 31일까지 홈택스에서 종합소득세 확정신고를 해 빠진 공제를 반영할 수 있습니다. 실업급여는 비과세 소득입니다(소득세법 제12조)." }
+        },
+        {
+          "@type": "Question",
+          "name": "건강보험 임의계속가입은 언제까지 신청해야 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "퇴직 전 18개월 동안 직장가입자 자격을 통산 1년(365일) 이상 유지한 사람이 대상입니다. 지역가입자가 된 뒤 최초로 고지받은 지역보험료의 납부기한부터 2개월이 지나기 전까지 국민건강보험공단(홈페이지·The건강보험 앱·1577-1000·지사)에 신청해야 합니다. 보험료는 퇴직 월을 포함한 최근 12개월 보수월액 평균×직장가입자 보험료율로 전액 본인이 부담하고, 퇴직 다음 날부터 최장 36개월까지 적용됩니다." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ivory:#FBF6EC;
+  --paper:#FFFFFF;
+  --green:#0E5A43;
+  --green-700:#0B4736;
+  --green-800:#083A2C;
+  --green-100:#E6F2EC;
+  --green-50:#F2F9F5;
+  --mint:#EAF5EF;
+  --ink:#17251F;
+  --muted:#5C6B64;
+  --line:#E6DECF;
+  --line-strong:#D5C9B5;
+  --gold:#A86B16;
+  --gold-100:#FBF0DC;
+  --red:#B4422E;
+  --radius:22px;
+  --shadow:0 12px 32px rgba(14,90,67,.08), 0 2px 6px rgba(14,90,67,.05);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",sans-serif;font-size:16px;line-height:1.68;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--green);font-weight:700}
+button{font:inherit}
+.wrap{width:min(1080px,100%);margin:0 auto;padding:0 18px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(251,246,236,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:900;font-size:1.05rem;letter-spacing:-.02em;white-space:nowrap}
+.logo{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--green);color:#fff;font-size:1rem;font-weight:900}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;min-width:0;flex:1 1 auto;justify-content:flex-end}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:0 0 auto;text-decoration:none;color:var(--green-700);font-size:.9rem;font-weight:700;padding:7px 11px;border-radius:999px;white-space:nowrap}
+.nav a:hover{background:var(--green-100)}
+.nav a.next{background:var(--green);color:#fff}
+.nav a.next:hover{background:var(--green-700)}
+.nav a.next .nn{display:none}
+
+/* hero */
+.hero{margin:22px 0 20px;padding:34px 26px 30px;border-radius:28px;color:#fff;background:
+  radial-gradient(600px 260px at 92% -20%,rgba(255,214,140,.28),transparent 62%),
+  radial-gradient(520px 300px at -8% 110%,rgba(122,214,176,.22),transparent 60%),
+  linear-gradient(160deg,#125F48 0%,#0B4736 58%,#083A2C 100%);
+  box-shadow:0 18px 40px rgba(8,58,44,.25)}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 12px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.14);font-size:.82rem;font-weight:700;letter-spacing:.02em}
+.hero h1{margin:0 0 12px;font-size:clamp(1.55rem,4.6vw,2.35rem);line-height:1.28;letter-spacing:-.03em;font-weight:900}
+.hero h1 em{font-style:normal;color:#FFD98A}
+.hero p{margin:0;max-width:640px;color:#E3F1EA;font-size:clamp(.94rem,2.4vw,1.04rem)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16);font-size:.82rem;font-weight:600;color:#F3FBF7}
+
+/* sections */
+.section{margin:22px 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;box-shadow:var(--shadow)}
+.card + .card{margin-top:22px}
+.sec-head{display:flex;align-items:flex-start;gap:12px;margin-bottom:6px}
+.sec-num{flex:0 0 auto;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--green-100);color:var(--green);font-weight:900;font-size:1rem;margin-top:2px}
+h2{margin:0;font-size:clamp(1.22rem,3.2vw,1.55rem);letter-spacing:-.025em;line-height:1.35;font-weight:900}
+.lead{margin:8px 0 20px;color:var(--muted);font-size:.95rem}
+.lead strong{color:var(--ink)}
+
+/* form */
+.grid{display:grid;gap:14px}
+@media (min-width:720px){.grid.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field > .label{font-weight:800;font-size:.92rem;letter-spacing:-.01em}
+.field .hint{font-size:.79rem;color:var(--muted);line-height:1.5;font-weight:500}
+.input-wrap{display:flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--line-strong);border-radius:14px;padding:0 13px;transition:border-color .15s,box-shadow .15s}
+.input-wrap:focus-within{border-color:var(--green);box-shadow:0 0 0 3px rgba(14,90,67,.13)}
+.input-wrap input{border:0;outline:0;width:100%;min-width:0;padding:12px 0;font:inherit;font-size:1.06rem;font-weight:800;color:var(--ink);background:transparent;text-align:right;letter-spacing:-.01em}
+.input-wrap input[type="date"]{text-align:left;font-weight:800;font-size:1rem;padding:11px 0;letter-spacing:0}
+.input-wrap .unit{flex:0 0 auto;color:var(--muted);font-weight:700;font-size:.9rem}
+.input-wrap.short{max-width:190px}
+.input-wrap.short input{text-align:center}
+.split{display:flex;gap:8px;flex-wrap:wrap}
+.split .input-wrap.short{max-width:150px;flex:1 1 120px}
+details.adv{margin-top:16px;border:1px dashed var(--line-strong);border-radius:16px;padding:0 16px;background:var(--green-50)}
+details.adv[open]{padding-bottom:18px;background:#fff;border-style:solid;border-color:var(--line)}
+details.adv summary{cursor:pointer;list-style:none;padding:14px 0;font-weight:800;font-size:.95rem;color:var(--green-700);display:flex;align-items:center;justify-content:space-between;gap:10px}
+details.adv summary::-webkit-details-marker{display:none}
+details.adv summary .chev{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--green-100);color:var(--green);display:grid;place-items:center;font-size:.8rem;transition:transform .2s}
+details.adv[open] summary .chev{transform:rotate(180deg)}
+.check{display:flex;align-items:flex-start;gap:8px;font-size:.82rem;color:var(--muted);font-weight:600;cursor:pointer;margin-top:2px}
+.check input{margin-top:3px;accent-color:var(--green);width:16px;height:16px}
+.subhead{margin:18px 0 10px;font-size:.88rem;font-weight:900;color:var(--green-700);letter-spacing:-.01em;display:flex;align-items:center;gap:8px}
+.subhead::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--green)}
+
+/* result */
+.result{margin-top:22px;border-radius:20px;border:1px solid #CBE3D5;background:linear-gradient(180deg,#F3FAF6 0%,#FFFFFF 72%);padding:22px 20px}
+.verdict-row{display:flex;flex-direction:column;gap:6px}
+.verdict{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;padding:7px 14px;border-radius:999px;background:var(--green);color:#fff;font-size:.86rem;font-weight:800}
+.verdict.std{background:#9A6210}
+.verdict.neutral{background:#5C6B64}
+.big-diff{margin:6px 0 0;font-size:clamp(1.55rem,4.6vw,2.1rem);font-weight:900;letter-spacing:-.03em;color:var(--green-800);line-height:1.25}
+.big-diff small{font-size:.52em;font-weight:800;color:var(--muted);margin-left:4px}
+.diff-sub{margin:0;color:var(--muted);font-size:.88rem}
+.big-net{margin-top:4px;font-size:clamp(1.7rem,5vw,2.3rem);font-weight:900;letter-spacing:-.03em;color:var(--green-800);line-height:1.2}
+.big-net small{font-size:.5em;font-weight:800;color:var(--muted);margin-left:6px}
+
+.table-note{margin:16px 0 0;font-size:.8rem;color:var(--muted)}
+table.tbl{width:100%;border-collapse:collapse;font-size:.9rem}
+.tbl-wrap{margin-top:16px;overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+.tbl th,.tbl td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl thead th{background:var(--green-50);color:var(--green-700);font-size:.8rem;font-weight:800}
+.tbl tbody th{text-align:left;font-weight:700;color:var(--ink);background:#fff;position:sticky;left:0;white-space:normal;min-width:132px}
+.tbl td:nth-child(2){font-weight:800}
+.tbl td:last-child{text-align:left;white-space:normal;min-width:120px;color:var(--muted);font-size:.8rem;font-weight:500}
+.tbl tbody th.total{background:var(--green-50)}
+.tbl tbody tr:last-child th,.tbl tbody tr:last-child td{border-bottom:0}
+.tbl td.total{font-weight:900;color:var(--green-800);font-size:1rem}
+.tbl th.total{font-weight:900;color:var(--green-800)}
+.tbl td small{display:block;font-size:.72rem;color:var(--muted);font-weight:500}
+
+.meta-line{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:var(--green-100);color:var(--green-700);font-size:.8rem;font-weight:800}
+.pill.gold{background:var(--gold-100);color:var(--gold)}
+
+.inline-cta{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:var(--gold-100);border:1px solid #EDD8B0;border-radius:14px;padding:13px 15px;font-size:.86rem;color:#5A4317}
+.inline-cta a{white-space:nowrap}
+
+/* compare box */
+.compare-box{margin-top:16px;border-radius:16px;border:1px dashed var(--line-strong);background:#FFFDF7;padding:15px 16px}
+.compare-box h3{margin:0 0 6px;font-size:.95rem;font-weight:900}
+.compare-box p{margin:0 0 8px;font-size:.88rem;color:var(--muted)}
+.deltas{display:flex;flex-wrap:wrap;gap:6px}
+.delta{display:inline-flex;padding:4px 10px;border-radius:999px;font-size:.78rem;font-weight:800;background:#fff;border:1px solid var(--line)}
+.delta.bad{color:var(--red);border-color:#EFD0C9;background:#FDF2EF}
+.delta.good{color:var(--green);border-color:#CFE5D8;background:var(--green-50)}
+.delta.plain{color:var(--ink)}
+
+/* checklist */
+.checks{display:grid;gap:14px;margin-top:6px}
+.check-card{border:1px solid var(--line);border-radius:18px;background:#fff;padding:18px 18px 12px}
+.check-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.check-no{flex:0 0 auto;display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--green);color:#fff;font-weight:900;font-size:.82rem;letter-spacing:.02em}
+.check-card h3{margin:0;font-size:1.03rem;font-weight:900;letter-spacing:-.02em;line-height:1.35}
+.check-card ul{margin:0;padding-left:18px;color:var(--muted);font-size:.9rem}
+.check-card li{margin:5px 0}
+.check-card li strong{color:var(--ink)}
+.check-card .law{display:inline-block;margin-top:8px;padding:3px 9px;border-radius:999px;background:var(--green-50);border:1px solid var(--green-100);color:var(--green-700);font-size:.72rem;font-weight:700}
+
+/* CTA banners */
+.ctas{display:grid;gap:16px;margin:26px 0}
+.cta{border-radius:24px;padding:26px 24px;display:flex;flex-direction:column;gap:8px;overflow:hidden;position:relative}
+.cta .badge{align-self:flex-start;padding:5px 11px;border-radius:999px;font-size:.76rem;font-weight:800;letter-spacing:.01em}
+.cta h3{margin:2px 0 0;font-size:clamp(1.15rem,3vw,1.4rem);font-weight:900;letter-spacing:-.025em;line-height:1.35}
+.cta p{margin:0;font-size:.9rem}
+.cta .btn{align-self:flex-start;margin-top:8px;display:inline-flex;align-items:center;gap:6px;padding:12px 20px;border-radius:999px;font-weight:900;font-size:.95rem;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.cta .btn:hover{transform:translateY(-1px)}
+.cta.littly{background:radial-gradient(700px 300px at 95% -30%,rgba(255,217,138,.25),transparent 60%),linear-gradient(150deg,#136349,#0B4736 70%);color:#fff;box-shadow:0 16px 36px rgba(8,58,44,.22)}
+.cta.littly .badge{background:rgba(255,217,138,.18);color:#FFD98A;border:1px solid rgba(255,217,138,.3)}
+.cta.littly p{color:#DDEFE7}
+.cta.littly .btn{background:#FFD98A;color:#3A2A07;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.cta.inpock{background:#fff;border:1.5px solid var(--green);color:var(--ink)}
+.cta.inpock .badge{background:var(--green-100);color:var(--green-700)}
+.cta.inpock p{color:var(--muted)}
+.cta.inpock .btn{background:var(--green);color:#fff}
+
+/* FAQ */
+.faq details{border:1px solid var(--line);border-radius:14px;background:#fff;padding:0 16px;margin-top:10px}
+.faq details summary{cursor:pointer;list-style:none;padding:15px 0;font-weight:800;font-size:.95rem;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.faq details summary::-webkit-details-marker{display:none}
+.faq details summary::after{content:"+";flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--green-100);color:var(--green);display:grid;place-items:center;font-weight:800;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details .a{padding:0 0 15px;color:var(--muted);font-size:.9rem}
+.faq details .a p{margin:0}
+
+/* footer */
+.site-footer{margin:30px 0 0;padding:28px 0 44px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem}
+.site-footer strong{color:var(--ink)}
+.site-footer ul{margin:8px 0 0;padding-left:18px}
+.site-footer li{margin:2px 0}
+.foot-brand{display:flex;align-items:center;gap:8px;font-weight:900;color:var(--ink);font-size:.95rem;margin-bottom:8px}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (max-width:680px){
+  .nav a.anchor{display:none}
+  .nav a.next .nw{display:none}
+  .nav a.next .nn{display:inline}
+}
+@media (max-width:520px){
+  .card{padding:20px 16px;border-radius:18px}
+  .hero{padding:26px 18px 24px;border-radius:22px}
+  .result{padding:18px 14px}
+  .tbl th,.tbl td{padding:9px 10px;font-size:.84rem}
+}
+@media (max-width:560px){
+  /* 모바일에서는 산정 기준 열을 접고 구분·금액 2열만 표시 */
+  .tbl thead th:nth-child(3),.tbl tbody td:nth-child(3){display:none}
+  .tbl tbody th{min-width:0}
+}
+@media print{
+  .site-header,.ctas,.inline-cta,.nav{display:none!important}
+  body{background:#fff}
+  .card,.hero{box-shadow:none}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true">₩</span>세이브머니 계산기</a>
+    <nav class="nav" aria-label="계산기 바로가기">
+      <a class="next" href="index.html"><span class="nw">1호 연말정산·월급</span><span class="nn">1호 계산기</span> →</a>
+      <a class="anchor" href="#calc-retire">퇴직금</a>
+      <a class="anchor" href="#calc-unemp">실업급여</a>
+      <a class="anchor" href="#checklist">이직 체크리스트</a>
+      <a class="anchor" href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">세이브머니 무료 계산기 2호 · 2026.12.21 기준</p>
+      <h1 id="hero-title">퇴직금 · 실업급여(구직급여) <em>통합 계산기</em><br>+ 중도퇴사 연말정산 체크리스트</h1>
+      <p>입사일과 최근 3개월 급여로 법정 퇴직금을 계산하고, 만 나이와 고용보험 가입기간으로 실업급여(구직급여) 예상 수령액을 확인해 보세요. <strong style="color:#fff">2026년 12월 31일 퇴사</strong>와 <strong style="color:#fff">2027년 1월 1일 퇴사</strong>로 달라지는 금액도 바로 비교해 드립니다.</p>
+      <div class="chips">
+        <span>근로기준법 제2조 · 근로자퇴직급여 보장법 제8조</span>
+        <span>2026년 최저임금 10,320원 · 2027년 10,700원</span>
+        <span>입력값은 내 브라우저에서만 계산</span>
+      </div>
+    </section>
+
+    <!-- ① 퇴직금 계산기 -->
+    <section class="card" id="calc-retire" aria-labelledby="retire-title">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">1</span>
+        <h2 id="retire-title">퇴직금 계산기 — 1일 평균임금 × 30일 × 재직일수 ÷ 365</h2>
+      </div>
+      <p class="lead">퇴직 전 <strong>3개월 동안 지급된 임금총액</strong>에 <strong>연간 상여금·연차수당의 3/12</strong>을 더해 1일 평균임금을 구하고, <strong>1일 평균임금 × 30일 × 재직일수 ÷ 365</strong>로 법정 퇴직금을 계산합니다(근로자퇴직급여 보장법 제8조). 계속근로기간이 <strong>1년 이상</strong>이어야 대상이고, 3개월의 총일수는 달력에 따라 89~92일로 달라집니다.</p>
+
+      <form id="retire-form" novalidate autocomplete="off">
+        <div class="grid g2">
+          <label class="field" for="r-hire">
+            <span class="label">입사일</span>
+            <span class="input-wrap"><input id="r-hire" type="date" value="2021-11-01" aria-describedby="r-hire-hint"></span>
+            <span class="hint" id="r-hire-hint">계속근로기간의 시작일(첫 출근일)</span>
+          </label>
+          <label class="field" for="r-leave">
+            <span class="label">퇴사일 <span style="color:var(--muted);font-weight:600">(마지막 근무일)</span></span>
+            <span class="input-wrap"><input id="r-leave" type="date" value="2026-12-31" aria-describedby="r-leave-hint"></span>
+            <span class="hint" id="r-leave-hint">마지막으로 일한 날. 재직일수는 입사일부터 이 날까지 그날을 포함해 셉니다.</span>
+          </label>
+          <label class="field" for="r-pay3m">
+            <span class="label">최근 3개월 급여 합계 <span style="color:var(--muted);font-weight:600">(세전)</span></span>
+            <span class="input-wrap"><input id="r-pay3m" type="text" inputmode="numeric" value="12,000,000" aria-describedby="r-pay3m-hint"><span class="unit">원</span></span>
+            <span class="hint" id="r-pay3m-hint">퇴사일 직전 3개월간 지급된 임금 총액(기본급·고정수당·연장수당·식대 포함). 산정 기간과 일수는 아래 결과에 표시됩니다.</span>
+          </label>
+        </div>
+
+        <details class="adv" id="retire-adv">
+          <summary>상여금 · 연차수당 · 통상임금 입력 <span style="font-weight:600;color:var(--muted);font-size:.82rem">모르면 비워두세요</span><span class="chev" aria-hidden="true">▾</span></summary>
+          <div class="grid g2">
+            <label class="field" for="r-bonus">
+              <span class="label">연간 상여금 총액 <span style="color:var(--muted);font-weight:600">(최근 1년 지급분)</span></span>
+              <span class="input-wrap"><input id="r-bonus" type="text" inputmode="numeric" value="4,000,000"><span class="unit">원</span></span>
+              <span class="hint">퇴직 전 12개월 동안 받은 상여금 전액 × 3/12을 평균임금에 더합니다(고용노동부 「평균임금 산정상의 상여금 취급요령」).</span>
+            </label>
+            <label class="field" for="r-leavepay">
+              <span class="label">연간 연차수당 <span style="color:var(--muted);font-weight:600">(이미 받은 것)</span></span>
+              <span class="input-wrap"><input id="r-leavepay" type="text" inputmode="numeric" value="800,000"><span class="unit">원</span></span>
+              <span class="hint">퇴직 전 1년간 실제로 지급받은 연차휴가수당 × 3/12. 퇴사하면서 받는 잔여 연차수당은 제외합니다.</span>
+            </label>
+            <label class="field" for="r-ordinary">
+              <span class="label">1일 통상임금 <span style="color:var(--muted);font-weight:600">(선택)</span></span>
+              <span class="input-wrap"><input id="r-ordinary" type="text" inputmode="numeric" placeholder="모르면 비워두세요"><span class="unit">원</span></span>
+              <span class="hint">평균임금보다 통상임금이 크면 통상임금을 기준으로 계산합니다(근로기준법 제2조 제2항).</span>
+            </label>
+          </div>
+        </details>
+      </form>
+
+      <div class="result" id="retire-result" aria-live="polite">
+        <div class="verdict-row">
+          <span class="verdict" id="r-verdict">계산 중</span>
+          <p class="big-diff" id="r-big">—</p>
+          <p class="diff-sub" id="r-sub"></p>
+        </div>
+        <div class="meta-line" id="r-meta"></div>
+        <div class="tbl-wrap">
+          <table class="tbl" aria-label="퇴직금 산정 내역">
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">금액 · 기간</th><th scope="col">산정 기준</th></tr>
+            </thead>
+            <tbody id="r-body"></tbody>
+          </table>
+        </div>
+        <p class="table-note">※ 1일 평균임금 = (최근 3개월 급여 + 연간 상여금 × 3/12 + 연간 연차수당 × 3/12) ÷ 3개월 총일수. 평균임금은 퇴직일(마지막 근무일 다음 날) 이전 3개월간 지급된 임금총액을 그 기간의 역일수로 나눈 금액입니다(근로기준법 제2조, 고용노동부 퇴직금 계산 안내). 원 미만은 버리고, 퇴직소득세·지방소득세는 반영하지 않은 <strong>세전</strong> 금액입니다. 육아휴직·병가 등 평균임금에서 빼는 기간이 3개월 안에 있으면 실제 금액과 달라질 수 있어요.</p>
+        <div class="inline-cta">
+          <span>이직·퇴사 준비를 한 번에 정리하고 싶다면? <strong>2026 이직·중도퇴사 원천징수 합산 가이드</strong>와 <strong>2027 연봉협상·이직 실수령액 계산</strong> PDF가 리틀리에 1,000원씩 있어요.</span>
+          <a href="https://litt.ly/savemoney_zip" target="_blank" rel="noopener">리틀리에서 보기 →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ② 실업급여 계산기 -->
+    <section class="card" id="calc-unemp" aria-labelledby="unemp-title">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">2</span>
+        <h2 id="unemp-title">실업급여(구직급여) 계산기 — 1일 구직급여 × 소정급여일수</h2>
+      </div>
+      <p class="lead">1일 구직급여는 <strong>퇴직 전 3개월 1일 평균임금의 60%</strong>에 <strong>상한액·하한액</strong>을 적용해 정하고(고용보험법 제45조·제46조), 지급일수는 <strong>이직일 당시 만 나이와 고용보험 가입기간</strong>에 따라 120~270일입니다(같은 법 제50조·별표 1). 하한액은 <strong>이직일 당시 최저임금 × 1일 소정근로시간 × 80%</strong>로, 2026년 이직자는 66,048원, 2027년 이직자는 68,480원(8시간 기준)입니다.</p>
+
+      <form id="unemp-form" novalidate autocomplete="off">
+        <div class="grid g2">
+          <label class="field" for="u-age">
+            <span class="label">만 나이 <span style="color:var(--muted);font-weight:600">(이직일 기준)</span></span>
+            <span class="input-wrap short"><input id="u-age" type="number" min="0" max="99" step="1" value="32" aria-describedby="u-age-hint"><span class="unit">세</span></span>
+            <span class="hint" id="u-age-hint">만 50세 이상이면 소정급여일수가 더 깁니다(예: 3년 이상 5년 미만 180일 → 210일)</span>
+          </label>
+          <label class="field" for="u-leave">
+            <span class="label">이직일 <span style="color:var(--muted);font-weight:600">(마지막 근무일)</span></span>
+            <span class="input-wrap"><input id="u-leave" type="date" value="2026-12-31" aria-describedby="u-leave-hint"></span>
+            <span class="hint" id="u-leave-hint">2026년 12월 31일까지면 2026년 최저임금 10,320원, 2027년 1월 1일 이후면 10,700원을 적용합니다.</span>
+          </label>
+          <div class="field">
+            <span class="label" id="u-ins-label">고용보험 가입기간 <span style="color:var(--muted);font-weight:600">(피보험기간)</span></span>
+            <div class="split" role="group" aria-labelledby="u-ins-label">
+              <span class="input-wrap short"><input id="u-years" type="number" min="0" max="45" step="1" value="3" aria-label="가입기간 년"><span class="unit">년</span></span>
+              <span class="input-wrap short"><input id="u-months" type="number" min="0" max="11" step="1" value="6" aria-label="가입기간 개월"><span class="unit">개월</span></span>
+            </div>
+            <span class="hint">가입기간이 1년 미만이어도 소정급여일수는 120일이며, 실제 수급에는 이직 전 18개월간 피보험단위기간 180일 이상이 필요합니다.</span>
+          </div>
+          <label class="field" for="u-pay">
+            <span class="label">퇴직 전 3개월 월평균 급여 <span style="color:var(--muted);font-weight:600">(세전)</span></span>
+            <span class="input-wrap"><input id="u-pay" type="text" inputmode="numeric" value="3,500,000" aria-describedby="u-pay-hint"><span class="unit">원</span></span>
+            <span class="hint" id="u-pay-hint">세전 월급(기본급+수당)의 평균. 상여금·연차수당 가산분까지 반영하려면 평균임금에 해당하는 금액을 넣으세요.</span>
+          </label>
+        </div>
+
+        <details class="adv" id="unemp-adv">
+          <summary>단시간 근로자 · 장애인 해당 시 <span style="font-weight:600;color:var(--muted);font-size:.82rem">기본값은 8시간 · 해당 없음</span><span class="chev" aria-hidden="true">▾</span></summary>
+          <div class="grid g2">
+            <label class="field" for="u-hours">
+              <span class="label">1일 소정근로시간</span>
+              <span class="input-wrap short"><input id="u-hours" type="number" min="1" max="12" step="1" value="8"><span class="unit">시간</span></span>
+              <span class="hint">하한액을 정할 때만 쓰입니다(하한액 = 최저임금 × 소정근로시간 × 80%). 상한액은 시간과 관계없이 그대로입니다.</span>
+            </label>
+            <div class="field">
+              <span class="label">해당 여부</span>
+              <label class="check" for="u-disabled"><input type="checkbox" id="u-disabled"><span>장애인 (소정급여일수를 만 50세 이상과 같게 적용)</span></label>
+              <span class="hint">고용보험법 별표 1 — 50세 이상 및 장애인은 1년 미만 120일부터 10년 이상 270일까지</span>
+            </div>
+          </div>
+        </details>
+      </form>
+
+      <div class="result" id="unemp-result" aria-live="polite">
+        <div class="verdict-row">
+          <span class="verdict" id="u-verdict">계산 중</span>
+          <p class="big-net" id="u-big">—</p>
+          <p class="diff-sub" id="u-sub"></p>
+        </div>
+        <div class="meta-line" id="u-meta"></div>
+        <div class="tbl-wrap">
+          <table class="tbl" aria-label="실업급여(구직급여) 산정 내역">
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">금액 · 일수</th><th scope="col">산정 기준</th></tr>
+            </thead>
+            <tbody id="u-body"></tbody>
+          </table>
+        </div>
+
+        <div class="compare-box" id="u-compare">
+          <h3 id="u-compare-title">이직일 연도에 따라 이렇게 달라집니다</h3>
+          <p id="u-compare-text"></p>
+          <div class="deltas" id="u-compare-deltas"></div>
+        </div>
+
+        <p class="table-note">※ 1일 구직급여 = min(1일 평균임금, 기초일액 상한 113,500원) × 60%, 이 값이 하한액보다 낮으면 하한액을 지급합니다(고용보험법 제45조·제46조, 시행령 제68조). <strong>2027년 상한액</strong>은 고용노동부가 2026.9.22 입법예고한 시행령 개정안(기초일액 상한 = 최저임금 × 8시간 × 1.374 → 상한 70,568원, 계산값)이 2026.12.21 기준 아직 공포 전이어서 현행 상한 68,100원으로 계산했습니다. 공포되면 2027.1.1 이후 이직자부터 새 상한이 적용될 수 있으니 신청 전 고용24·고용노동부 1350에서 확인하세요. <strong>주 6일 지급 개편</strong>(고용보험법 개정안, 의안 2223756)은 국회 본회의 계류 중이며, 통과 시 2027.4.1 이후 이직한 근로자부터 적용되고 총 지급액과 소정급여일수는 그대로입니다. 실업 신고일부터 7일은 대기기간으로 지급되지 않고, 수급기간은 이직일 다음 날부터 12개월입니다. 실제 수령액은 고용센터의 수급자격 심사와 실업인정 결과에 따라 달라집니다.</p>
+        <div class="inline-cta">
+          <span>퇴사 후 5월 종합소득세 신고까지 챙기고 싶다면? <strong>2026 이직·중도퇴사 원천징수 합산 가이드</strong>와 <strong>연말정산 실전 체크리스트</strong>가 리틀리에 있어요.</span>
+          <a href="https://litt.ly/savemoney_zip" target="_blank" rel="noopener">리틀리에서 보기 →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ③ 이직·중도퇴사 체크리스트 -->
+    <section class="card" id="checklist" aria-labelledby="check-title">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">3</span>
+        <h2 id="check-title">이직 · 중도퇴사 체크리스트 요약</h2>
+      </div>
+      <p class="lead">퇴사 후 놓치기 쉬운 서류와 신고 일정입니다. <strong>원천징수영수증 · 건강보험 임의계속가입 · 연말정산 합산 신고</strong> 세 가지만 챙겨도 대부분 정리됩니다.</p>
+
+      <div class="checks">
+        <article class="check-card">
+          <div class="check-head"><span class="check-no">01</span><h3>원천징수영수증 · 퇴직금 챙기기</h3></div>
+          <ul>
+            <li><strong>퇴직금은 퇴직일부터 14일 이내</strong>에 받아야 합니다. 회사와 합의로 연장한 경우를 빼면 지연 이자를 청구할 수 있어요.</li>
+            <li>회사는 <strong>퇴직한 달의 급여 지급일이 속한 달의 다음 달 말일</strong>까지 근로소득 원천징수영수증을 발급해야 합니다.</li>
+            <li>회사가 홈택스로 제출했다면 <strong>손택스 → 조회/발급 → 근로소득 지급명세서 조회</strong>에서도 확인·출력할 수 있어요(제출 다음 날부터).</li>
+            <li>퇴직금은 퇴직소득으로 따로 과세되므로 <strong>퇴직소득 원천징수영수증</strong>도 함께 받아 두세요.</li>
+          </ul>
+          <span class="law">근로자퇴직급여 보장법 제9조 · 소득세법 제143조</span>
+        </article>
+
+        <article class="check-card">
+          <div class="check-head"><span class="check-no">02</span><h3>건강보험 — 임의계속가입 vs 지역가입자 전환</h3></div>
+          <ul>
+            <li>퇴사하면 그 다음 날 직장가입자 자격이 상실되고, 소득·재산에 따라 <strong>지역가입자 보험료</strong>가 고지됩니다. 피부양자 자격이 없으면 바로 확인하세요.</li>
+            <li><strong>임의계속가입</strong>: 퇴직 전 18개월 동안 직장가입자 자격을 통산 <strong>1년(365일) 이상</strong> 유지한 사람이 대상입니다. <strong>지역가입자 최초 고지 보험료의 납부기한부터 2개월 이내</strong>에 신청해야 하고, 퇴직 다음 날부터 <strong>최장 36개월</strong>까지 적용됩니다.</li>
+            <li>보험료는 퇴직 월을 포함한 최근 12개월 보수월액 평균 × 직장가입자 보험료율로 <strong>전액 본인 부담</strong>이지만, 지역보험료보다 적으면 유리하고 피부양자 등재도 됩니다.</li>
+            <li>신청: 국민건강보험공단 홈페이지·The건강보험 앱, 지사 방문·팩스·우편, 고객센터 1577-1000. 국민연금도 지역가입자로 전환되며 소득이 없으면 납부예외를 신청할 수 있어요.</li>
+          </ul>
+          <span class="law">국민건강보험법 제110조 · 시행령 제77조</span>
+        </article>
+
+        <article class="check-card">
+          <div class="check-head"><span class="check-no">03</span><h3>연말정산 — 중도퇴사 합산 신고 팁</h3></div>
+          <ul>
+            <li><strong>퇴직한 달 급여를 받을 때 회사가 먼저 정산</strong>합니다. 그해 1월 1일부터 퇴직일까지 소득이 대상이에요. <strong>퇴사 전에 소득·세액공제신고서</strong>를 내지 않으면 기본공제 본인분과 표준세액공제 13만 원만 반영되니 서둘러 제출하세요.</li>
+            <li><strong>같은 해에 재취업했다면</strong>: 전 직장의 근로소득 원천징수영수증과 원천징수부 사본을 새 회사에 내면, 다음 해 2월 새 회사가 두 소득을 합산해 연말정산합니다. 이 서류를 안 내면 5월에 직접 합산 신고해야 할 수 있어요.</li>
+            <li><strong>연말까지 재취업하지 않았다면</strong>: 다음 해 <strong>5월 1일~5월 31일</strong> 홈택스 종합소득세 확정신고(근로소득 신고)로 빠진 공제를 반영해 환급받을 수 있어요. 2026년 귀속이면 2027년 5월 31일까지입니다.</li>
+            <li><strong>공백기 지출은 공제 제외</strong>: 신용카드 사용액, 보험료, 의료비, 교육비는 근로를 제공한 기간(퇴사 전)에 쓴 것만 공제됩니다. 기부금과 부양가족 인적공제는 기간 제한이 없어요. 실업급여는 비과세 소득입니다.</li>
+          </ul>
+          <span class="law">소득세법 제137조·제138조·제140조 · 제12조</span>
+        </article>
+      </div>
+
+      <div class="inline-cta">
+        <span><strong>2026 이직·중도퇴사 원천징수 합산 가이드</strong> · <strong>2027 연봉협상·이직 실수령액 계산</strong> · <strong>2026 연말정산 실전 체크리스트 32쪽</strong> — 리틀리 PDF 스토어에서 각 1,000원.</span>
+        <a href="https://litt.ly/savemoney_zip" target="_blank" rel="noopener">리틀리에서 보기 →</a>
+      </div>
+    </section>
+
+    <!-- CTA 배너 -->
+    <section class="ctas" aria-label="세이브머니 채널 안내">
+      <div class="cta littly">
+        <span class="badge">리틀리 PDF 스토어 · 초특가 1,000원부터</span>
+        <h3>이직·퇴사 준비물을 PDF 한 묶음으로 받아보세요</h3>
+        <p>2026 이직·중도퇴사 원천징수 합산 가이드, 2027 연봉협상·이직 실수령액 계산, 2026 연말정산 실전 체크리스트 32쪽, 직장인 월급·연말정산 자동계산 엑셀 키트 등 16종이 준비되어 있어요.</p>
+        <a class="btn" href="https://litt.ly/savemoney_zip" target="_blank" rel="noopener">리틀리에서 보기 →</a>
+      </div>
+      <div class="cta inpock">
+        <span class="badge">인포크링크</span>
+        <h3>세이브머니의 블로그·스토어를 한 곳에서</h3>
+        <p>티스토리 · 네이버 블로그 · 리틀리 PDF · 크몽 제작 대행 링크를 모아 두었어요.</p>
+        <a class="btn" href="https://link.inpock.co.kr/savemoney_zip" target="_blank" rel="noopener">링크 모음 보기 →</a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="card faq" id="faq" aria-labelledby="faq-title">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">?</span>
+        <h2 id="faq-title">자주 묻는 질문</h2>
+      </div>
+      <details>
+        <summary>퇴직금은 얼마나 다녀야 받을 수 있나요?</summary>
+        <div class="a"><p>계속근로기간이 1년 이상이고 4주를 평균하여 1주간 소정근로시간이 15시간 이상이면 법정 퇴직금 대상입니다(근로자퇴직급여 보장법 제4조·제8조). 1년 이상이면 계속근로기간 1년에 대하여 30일분 이상의 평균임금을 지급해야 하고, 1년이 넘는 기간은 일수에 비례해 계산합니다. 퇴직금은 퇴직일부터 14일 이내에 지급해야 합니다(같은 법 제9조).</p></div>
+      </details>
+      <details>
+        <summary>퇴직금 계산에 상여금과 연차수당도 들어가나요?</summary>
+        <div class="a"><p>들어갑니다. 퇴직 전 3개월 임금총액에 퇴직 전 12개월 동안 지급받은 연간 상여금 전액의 3/12과, 퇴직 전 1년간 실제로 지급받은 연차휴가수당의 3/12을 더한 뒤 그 3개월의 총일수(89~92일)로 나누어 1일 평균임금을 구합니다. 퇴사하면서 비로소 받는 잔여 연차수당은 퇴직 전에 지급된 임금이 아니므로 제외됩니다.</p></div>
+      </details>
+      <details>
+        <summary>평균임금이 통상임금보다 낮으면 퇴직금은 어떻게 되나요?</summary>
+        <div class="a"><p>근로기준법 제2조 제2항에 따라 평균임금보다 통상임금이 높으면 통상임금을 평균임금으로 보아 퇴직금을 계산합니다. 이 계산기는 선택 입력란에 1일 통상임금을 넣으면 평균임금과 비교해 더 높은 금액을 기준으로 계산합니다.</p></div>
+      </details>
+      <details>
+        <summary>2026년 12월 퇴사와 2027년 1월 퇴사는 실업급여가 얼마나 다른가요?</summary>
+        <div class="a"><p>구직급여 하한액은 이직일 당시 최저임금의 80%에 1일 소정근로시간을 곱해 정합니다. 2026년 이직자는 최저임금 10,320원 기준으로 8시간 하한액 66,048원, 상한액 68,100원(기초일액 상한 113,500원의 60%)입니다. 2027년 이직자는 최저임금 10,700원 기준으로 하한액이 68,480원으로 올라, 현행 시행령 상한액 68,100원보다 380원 높아집니다. 고용보험법 제46조 제2항에 따라 계산액이 하한액보다 낮으면 하한액을 지급하므로, 2027년 이직한 1일 8시간 근로자는 68,480원을 받습니다.</p></div>
+      </details>
+      <details>
+        <summary>2027년 실업급여 상한액 70,568원은 확정된 금액인가요?</summary>
+        <div class="a"><p>아닙니다. 고용노동부는 2026년 9월 22일 구직급여 상한액을 하한액에 연동하는 내용의 고용보험법 시행령 일부개정령안(공고 제2026-446호)을 입법예고했습니다. 안대로면 기초일액 상한이 최저임금×8시간×1.374로 바뀌어 2027년 상한액은 70,568원(계산값)이 되지만, 2026년 12월 21일 기준 공포 전입니다. 확정 지급액은 공포된 시행령과 부칙을 고용24나 고용노동부 상담센터 1350에서 확인해야 합니다.</p></div>
+      </details>
+      <details>
+        <summary>실업급여 주 6일 지급은 2027년부터 시작되나요?</summary>
+        <div class="a"><p>아직 확정되지 않았습니다. 고용보험법 일부개정법률안(대안, 의안번호 2223756)은 2026년 11월 30일 국회 소관위원회와 12월 8일 법제사법위원회를 통과했지만 2026년 12월 21일 기준 본회의 표결 전입니다. 통과되면 부칙에 따라 2027년 4월 1일 이후 이직한 근로자부터 매주 1일을 제외하고 지급하며, 총 지급액과 소정급여일수(120~270일)는 그대로입니다.</p></div>
+      </details>
+      <details>
+        <summary>중도퇴사하면 연말정산은 어떻게 하나요?</summary>
+        <div class="a"><p>회사는 퇴직하는 달의 급여를 지급할 때 그해 1월 1일부터 퇴직일까지의 근로소득으로 연말정산을 합니다(소득세법 제137조). 퇴사 전에 소득·세액공제신고서를 내지 않으면 기본공제 본인분과 표준세액공제 13만 원만 반영됩니다. 같은 해에 재취업하면 전 직장의 근로소득 원천징수영수증을 새 회사에 제출해 다음 해 2월 새 회사가 합산 정산하고(제138조), 재취업하지 않았다면 다음 해 5월 1일부터 5월 31일까지 홈택스에서 종합소득세 확정신고를 해 빠진 공제를 반영할 수 있습니다. 실업급여는 비과세 소득입니다(소득세법 제12조).</p></div>
+      </details>
+      <details>
+        <summary>건강보험 임의계속가입은 언제까지 신청해야 하나요?</summary>
+        <div class="a"><p>퇴직 전 18개월 동안 직장가입자 자격을 통산 1년(365일) 이상 유지한 사람이 대상입니다. 지역가입자가 된 뒤 최초로 고지받은 지역보험료의 납부기한부터 2개월이 지나기 전까지 국민건강보험공단(홈페이지·The건강보험 앱·1577-1000·지사)에 신청해야 합니다. 보험료는 퇴직 월을 포함한 최근 12개월 보수월액 평균×직장가입자 보험료율로 전액 본인이 부담하고, 퇴직 다음 날부터 최장 36개월까지 적용됩니다.</p></div>
+      </details>
+    </section>
+
+    <!-- 다른 계산기 -->
+    <section class="card" id="more-tools" aria-labelledby="more-title">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">₩</span>
+        <h2 id="more-title">세이브머니 계산기 1호 · 2호</h2>
+      </div>
+      <p class="lead">연말정산·월급 실수령액은 <strong>1호</strong>에서, 퇴직금·실업급여·중도퇴사 정리는 이 <strong>2호</strong>에서 바로 계산할 수 있어요.</p>
+      <div class="inline-cta">
+        <span><strong>1호 — 2026 연말정산 표준세액공제 vs 특별세액공제 · 2027 월급 실수령액 계산기</strong></span>
+        <a href="index.html">연말정산·월급 계산기 열기 →</a>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-brand"><span class="logo" aria-hidden="true">₩</span>세이브머니 계산기</div>
+    <p><strong>참고용 안내입니다.</strong> 이 계산기는 근로기준법·근로자퇴직급여 보장법·고용보험법·소득세법과 고용노동부·국민건강보험공단 안내를 바탕으로 한 추정치이며, 실제 퇴직금과 구직급여는 회사 급여 규정·평균임금 산정 내역·고용센터 심사 결과에 따라 달라질 수 있습니다. 입력한 값은 브라우저 안에서만 계산되며 서버로 전송·저장되지 않습니다.</p>
+    <p style="margin-bottom:0"><strong>기준 자료 (2026.12.21 확인)</strong></p>
+    <ul>
+      <li>근로기준법 제2조(평균임금·통상임금), 근로자퇴직급여 보장법 제8조·제9조 — 고용노동부 퇴직금 계산 안내(평균임금 = 퇴직 전 3개월 임금총액 ÷ 3개월 총일수, 상여금·연차수당 3/12 가산)</li>
+      <li>고용보험법 제45조·제46조·제48조~제50조 및 별표 1(소정급여일수 120~270일), 고용보험법 시행령 제68조(급여기초 임금일액 상한 113,500원 → 구직급여 상한 68,100원)</li>
+      <li>고용노동부 고시 제2026-60호(2026.8.5) — 2027년 적용 최저임금 시간급 10,700원(월 환산 2,236,300원), 2026년 적용 최저임금 시간급 10,320원</li>
+      <li>고용노동부 「고용보험 안내」(2026.2) — 2026년 구직급여 1일 상한 68,100원, 하한 66,048원(1일 소정근로시간 8시간 기준)</li>
+      <li>고용노동부 공고 제2026-446호(2026.9.22) 고용보험법 시행령 일부개정령안 — 구직급여 상한액 하한액 연동(입법예고, 2026.12.21 기준 공포 전)</li>
+      <li>국민건강보험법 제110조·시행령 제77조 — 임의계속가입(퇴직 전 18개월 통산 1년 이상, 최초 고지 납부기한부터 2개월 이내 신청, 최장 36개월)</li>
+      <li>소득세법 제12조·제137조·제138조·제140조·제143조 — 중도퇴사 연말정산, 합산 정산, 원천징수영수증 발급</li>
+    </ul>
+    <p style="margin-top:14px">© 세이브머니 · 무료 정보 제공 도구</p>
+  </div>
+</footer>
+
+<!-- ================= 계산 코어 (DOM과 분리, 단독 검증 가능) ================= -->
+<script id="calc-core">
+(function (root) {
+  'use strict';
+
+  var MS_DAY = 86400000;
+  var WEEKS_13 = 0.25; // 3/12 — 상여금·연차수당 가산 비율
+
+  // 연도별 구직급여 기준 (확정·현행 시행령)
+  var RULES = {
+    2026: { minWage: 10320, baseCap: 113500 },
+    2027: { minWage: 10700, baseCap: 113500 } // 2027년 상한액 개정 시행령은 2026.12.21 기준 공포 전
+  };
+
+  // 소정급여일수 표 (고용보험법 제50조·별표 1)
+  var BENEFIT_DAYS_STD = [120, 150, 180, 210, 240];    // 50세 미만
+  var BENEFIT_DAYS_SENIOR = [120, 180, 210, 240, 270]; // 50세 이상 및 장애인
+
+  // 0.1×0.2 곱셈에서 1원이 깎이는 부동소수점 오차 보정
+  function floorSafe(x) { return Math.floor(x + 1e-6); }
+
+  function parseYMD(s) {
+    if (typeof s !== 'string') return null;
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s.trim());
+    if (!m) return null;
+    var y = +m[1], mo = +m[2], d = +m[3];
+    var t = Date.UTC(y, mo - 1, d);
+    var dt = new Date(t);
+    if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) return null;
+    return t;
+  }
+
+  function ymdOf(t) {
+    var dt = new Date(t);
+    var y = dt.getUTCFullYear(), m = dt.getUTCMonth() + 1, d = dt.getUTCDate();
+    return y + '-' + (m < 10 ? '0' + m : m) + '-' + (d < 10 ? '0' + d : d);
+  }
+
+  function daysInMonth(y, m) { return new Date(Date.UTC(y, m, 0)).getUTCDate(); } // m: 1~12
+
+  // 민법 제160조 역에 의한 계산 — 해당 일이 없으면 그 달 말일로 보정
+  function addMonthsClamped(t, n) {
+    var dt = new Date(t);
+    var total = dt.getUTCFullYear() * 12 + dt.getUTCMonth() + n;
+    var y = Math.floor(total / 12);
+    var m0 = total % 12;
+    if (m0 < 0) { m0 += 12; y -= 1; }
+    var d = Math.min(dt.getUTCDate(), daysInMonth(y, m0 + 1));
+    return Date.UTC(y, m0, d);
+  }
+
+  function daysBetween(a, b) { return Math.round((b - a) / MS_DAY); }
+
+  // 퇴직일(마지막 근무일 L의 다음 날) 이전 3개월 산정기간
+  // 예: L=2017-09-15 → 퇴직일 9/16 → 6/16~9/15 (92일)
+  //     L=2027-07-30 → 퇴직일 7/31 → 4/30~7/30 (92일)
+  function avgPeriod(leaveT) {
+    var retireT = leaveT + MS_DAY;
+    var startT = addMonthsClamped(retireT, -3);
+    return { startT: startT, endT: leaveT, days: daysBetween(startT, leaveT) + 1 };
+  }
+
+  /* ---------- ① 퇴직금 ---------- */
+  function severance(inp) {
+    inp = inp || {};
+    var hireT = parseYMD(inp.hireDate), leaveT = parseYMD(inp.leaveDate);
+    if (hireT == null || leaveT == null || leaveT < hireT) return { ok: false };
+
+    var days = daysBetween(hireT, leaveT) + 1;
+    var per = avgPeriod(leaveT);
+    var useStartT = per.startT < hireT ? hireT : per.startT;
+    var periodDays = daysBetween(useStartT, leaveT) + 1;
+
+    var pay3m = Math.max(0, +inp.pay3m || 0);
+    var annualBonus = Math.max(0, +inp.annualBonus || 0);
+    var annualLeavePay = Math.max(0, +inp.annualLeavePay || 0);
+    var bonusAdd = annualBonus * WEEKS_13;
+    var leaveAdd = annualLeavePay * WEEKS_13;
+    var totalWage = pay3m + bonusAdd + leaveAdd;
+    var avgWage = totalWage / periodDays;
+
+    var ordinaryWage = Math.max(0, +inp.dailyOrdinaryWage || 0);
+    var baseUsed = 'average';
+    var baseWage = avgWage;
+    if (ordinaryWage > avgWage) { baseUsed = 'ordinary'; baseWage = ordinaryWage; }
+
+    var eligible = days >= 365;
+    var pay = eligible ? floorSafe(baseWage * 30 * days / 365) : 0;
+
+    // 재직기간(년·개월) — 달력 기준
+    var h = new Date(hireT), l = new Date(leaveT);
+    var totalMonths = (l.getUTCFullYear() - h.getUTCFullYear()) * 12 + (l.getUTCMonth() - h.getUTCMonth());
+    if (l.getUTCDate() < h.getUTCDate()) totalMonths -= 1;
+    if (totalMonths < 0) totalMonths = 0;
+
+    return {
+      ok: true,
+      hireDate: ymdOf(hireT), leaveDate: ymdOf(leaveT),
+      days: days, eligible: eligible,
+      empYears: Math.floor(totalMonths / 12), empMonths: totalMonths % 12,
+      periodStart: ymdOf(useStartT), periodEnd: ymdOf(leaveT), periodDays: periodDays,
+      pay3m: pay3m, annualBonus: annualBonus, annualLeavePay: annualLeavePay,
+      bonusAdd: bonusAdd, leaveAdd: leaveAdd, totalWage: totalWage,
+      avgWage: avgWage, ordinaryWage: ordinaryWage, baseWage: baseWage, baseUsed: baseUsed,
+      severance: pay
+    };
+  }
+
+  /* ---------- ② 실업급여(구직급여) ---------- */
+  function ruleYear(leaveT) {
+    var y = new Date(leaveT).getUTCFullYear();
+    return y <= 2026 ? 2026 : 2027;
+  }
+
+  function benefitDaysFor(age, insMonths, disabled) {
+    var senior = !!disabled || age >= 50;
+    var table = senior ? BENEFIT_DAYS_SENIOR : BENEFIT_DAYS_STD;
+    var m = insMonths;
+    if (m < 12) return table[0];
+    if (m < 36) return table[1];
+    if (m < 60) return table[2];
+    if (m < 120) return table[3];
+    return table[4];
+  }
+
+  // 1일 구직급여 (연도 규칙만 분리 — 2026 vs 2027 비교용)
+  function benefitFor(avgWage, dailyHours, year) {
+    var rule = RULES[year] || RULES[2027];
+    var hours = dailyHours > 0 ? dailyHours : 8;
+    var avg = Math.max(0, avgWage || 0);
+    var baseDaily = Math.min(avg, rule.baseCap);
+    var calc60 = floorSafe(baseDaily * 0.6);
+    var lower = floorSafe(rule.minWage * hours * 0.8);
+    var upper = floorSafe(rule.baseCap * 0.6);
+    var daily = Math.max(calc60, lower);
+    var bound = 'calc';
+    if (calc60 < lower) bound = 'lower';
+    else if (avg > rule.baseCap) bound = 'upper';
+    return {
+      year: year, minWage: rule.minWage, baseCap: rule.baseCap,
+      avgWage: avg, dailyHours: hours,
+      baseDaily: baseDaily, calc60: calc60, lower: lower, upper: upper,
+      daily: daily, bound: bound, inverted: lower > upper
+    };
+  }
+
+  function unemployment(inp) {
+    inp = inp || {};
+    var leaveT = parseYMD(inp.leaveDate);
+    if (leaveT == null) return { ok: false };
+
+    var age = Math.max(0, Math.min(120, Math.floor(+inp.age || 0)));
+    var insMonths = Math.max(0, Math.floor(+inp.insMonths || 0));
+    var monthlyPay = Math.max(0, +inp.monthlyPay || 0);
+    var dailyHours = (+inp.dailyHours > 0) ? +inp.dailyHours : 8;
+    var disabled = !!inp.disabled;
+
+    var per = avgPeriod(leaveT);
+    var totalPay3m = monthlyPay * 3;
+    var avgWage = totalPay3m / per.days;
+    var year = ruleYear(leaveT);
+    var b = benefitFor(avgWage, dailyHours, year);
+    var benefitDays = benefitDaysFor(age, insMonths, disabled);
+    var senior = disabled || age >= 50;
+
+    return {
+      ok: true, leaveDate: ymdOf(leaveT), year: year,
+      age: age, insMonths: insMonths, insYears: Math.floor(insMonths / 12), insMonthsPart: insMonths % 12,
+      monthlyPay: monthlyPay, dailyHours: dailyHours, disabled: disabled, senior: senior,
+      periodStart: ymdOf(per.startT), periodEnd: ymdOf(leaveT), threeMonthDays: per.days,
+      totalPay3m: totalPay3m, avgWage: avgWage,
+      minWage: b.minWage, baseCap: b.baseCap, baseDaily: b.baseDaily,
+      calc60: b.calc60, lower: b.lower, upper: b.upper, daily: b.daily,
+      bound: b.bound, inverted: b.inverted,
+      benefitDays: benefitDays, total: b.daily * benefitDays
+    };
+  }
+
+  root.SMRetire = {
+    RULES: RULES,
+    BENEFIT_DAYS_STD: BENEFIT_DAYS_STD,
+    BENEFIT_DAYS_SENIOR: BENEFIT_DAYS_SENIOR,
+    parseYMD: parseYMD,
+    ymdOf: ymdOf,
+    addMonthsClamped: addMonthsClamped,
+    avgPeriodInfo: function (leaveDate) {
+      var t = parseYMD(leaveDate);
+      if (t == null) return null;
+      var p = avgPeriod(t);
+      return { start: ymdOf(p.startT), end: ymdOf(p.endT), days: p.days };
+    },
+    severance: severance,
+    benefitDaysFor: benefitDaysFor,
+    benefitFor: benefitFor,
+    unemployment: unemployment
+  };
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
+
+<!-- ================= 화면 연결 ================= -->
+<script>
+(function () {
+  'use strict';
+  if (typeof document === 'undefined' || !window.SMRetire) return;
+
+  function el(id) { return document.getElementById(id); }
+  function digits(v) { return String(v || '').replace(/[^0-9]/g, ''); }
+  function num(id) { return Number(digits(el(id).value) || 0); }
+  function fmt(n) { return Math.round(n || 0).toLocaleString('ko-KR'); }
+  function won(n) { return fmt(n) + '원'; }
+  function dotDate(s) { return String(s || '').replace(/-/g, '.'); }
+  function formatInput(input) {
+    var d = digits(input.value);
+    if (d.length > 12) d = d.slice(0, 12);
+    input.value = d ? Number(d).toLocaleString('ko-KR') : '';
+  }
+
+  /* ---------- ① 퇴직금 ---------- */
+  function renderRetire() {
+    var res = window.SMRetire.severance({
+      hireDate: el('r-hire').value,
+      leaveDate: el('r-leave').value,
+      pay3m: num('r-pay3m'),
+      annualBonus: num('r-bonus'),
+      annualLeavePay: num('r-leavepay'),
+      dailyOrdinaryWage: num('r-ordinary')
+    });
+
+    var verdict = el('r-verdict'), big = el('r-big'), sub = el('r-sub');
+
+    if (!res.ok) {
+      verdict.className = 'verdict neutral';
+      verdict.textContent = '입사일과 퇴사일을 확인해 주세요';
+      big.textContent = '—';
+      sub.textContent = '퇴사일(마지막 근무일)은 입사일과 같거나 그 이후여야 합니다.';
+      el('r-meta').innerHTML = '';
+      el('r-body').innerHTML = '';
+      return;
+    }
+
+    var empText = (res.empYears > 0 ? res.empYears + '년 ' : '') + (res.empMonths > 0 || res.empYears === 0 ? res.empMonths + '개월' : '');
+    empText = empText.trim();
+
+    if (!res.eligible) {
+      verdict.className = 'verdict neutral';
+      verdict.textContent = '계속근로 1년 미만 — 법정 퇴직금 대상이 아니에요';
+      big.innerHTML = '0원';
+      sub.textContent = '재직일수 ' + fmt(res.days) + '일(' + empText + '). 법정 퇴직금은 계속근로기간 1년 이상이고 주 15시간 이상 근무한 경우에 발생합니다(근로자퇴직급여 보장법 제8조).';
+    } else {
+      verdict.className = 'verdict';
+      verdict.textContent = '법정 퇴직금 대상 · ' + (res.baseUsed === 'ordinary' ? '통상임금 기준' : '평균임금 기준');
+      big.innerHTML = fmt(res.severance) + '원<small>세전</small>';
+      sub.textContent = '1일 ' + (res.baseUsed === 'ordinary' ? '통상' : '평균') + '임금 ' + won(Math.floor(res.baseWage)) + ' × 30일 × ' + fmt(res.days) + '일 ÷ 365';
+    }
+
+    el('r-meta').innerHTML =
+      '<span class="pill">재직 ' + empText + ' · ' + fmt(res.days) + '일</span>' +
+      '<span class="pill">평균임금 산정 ' + fmt(res.periodDays) + '일</span>' +
+      '<span class="pill gold">퇴직금 지급 기한 14일</span>';
+
+    var rows = [
+      ['재직일수', fmt(res.days) + '일', dotDate(res.hireDate) + ' ~ ' + dotDate(res.leaveDate) + ' (양 끝 포함)'],
+      ['평균임금 산정기간', dotDate(res.periodStart) + ' ~ ' + dotDate(res.periodEnd), res.periodDays + '일' + (res.periodDays < 89 ? ' (입사 3개월 미만)' : '')],
+      ['최근 3개월 급여 합계', fmt(res.pay3m) + '원', '세전 임금총액'],
+      ['연간 상여금 × 3/12', fmt(res.bonusAdd) + '원', '연간 ' + fmt(res.annualBonus) + '원 기준'],
+      ['연간 연차수당 × 3/12', fmt(res.leaveAdd) + '원', '연간 ' + fmt(res.annualLeavePay) + '원 기준'],
+      ['임금총액 합계', fmt(res.totalWage) + '원', '3개월 급여 + 상여·연차 가산']
+    ];
+    if (res.ordinaryWage > 0) {
+      rows.push(['1일 통상임금', fmt(res.ordinaryWage) + '원', res.baseUsed === 'ordinary' ? '평균임금보다 높아 이 금액 적용' : '평균임금보다 낮아 미적용']);
+    }
+    rows.push(['1일 평균임금', fmt(res.avgWage) + '원', '임금총액 합계 ÷ ' + res.periodDays + '일']);
+    rows.push(['적용 기준임금', fmt(res.baseWage) + '원', res.baseUsed === 'ordinary' ? '통상임금 기준' : '평균임금 기준']);
+
+    var body = '';
+    for (var i = 0; i < rows.length; i++) {
+      body += '<tr><th scope="row">' + rows[i][0] + '</th><td>' + rows[i][1] + '</td><td>' + rows[i][2] + '</td></tr>';
+    }
+    body += '<tr><th scope="row" class="total">예상 퇴직금 (세전)</th><td class="total">' + fmt(res.severance) + '원</td><td>기준임금 × 30일 × ' + fmt(res.days) + '일 ÷ 365' + (res.eligible ? '' : ' (1년 미만)') + '</td></tr>';
+    el('r-body').innerHTML = body;
+  }
+
+  /* ---------- ② 실업급여 ---------- */
+  function renderUnemp() {
+    var years = Math.max(0, parseInt(el('u-years').value, 10) || 0);
+    var months = Math.max(0, parseInt(el('u-months').value, 10) || 0);
+    var res = window.SMRetire.unemployment({
+      age: parseInt(el('u-age').value, 10) || 0,
+      insMonths: years * 12 + months,
+      monthlyPay: num('u-pay'),
+      leaveDate: el('u-leave').value,
+      dailyHours: parseFloat(el('u-hours').value) || 8,
+      disabled: el('u-disabled').checked
+    });
+
+    var verdict = el('u-verdict'), big = el('u-big'), sub = el('u-sub');
+
+    if (!res.ok) {
+      verdict.className = 'verdict neutral';
+      verdict.textContent = '이직일을 확인해 주세요';
+      big.textContent = '—';
+      sub.textContent = '이직일(마지막 근무일)을 입력하면 1일 구직급여와 예상 수령액을 계산해 드립니다.';
+      el('u-meta').innerHTML = '';
+      el('u-body').innerHTML = '';
+      el('u-compare-text').textContent = '';
+      el('u-compare-deltas').innerHTML = '';
+      return;
+    }
+
+    if (res.monthlyPay <= 0) {
+      verdict.className = 'verdict neutral';
+      verdict.textContent = '퇴직 전 3개월 월평균 급여를 입력해 주세요';
+      big.textContent = '—';
+      sub.textContent = '세전 월평균 급여를 입력하면 1일 구직급여(상·하한 적용)와 총 예상 수령액을 바로 계산합니다.';
+      el('u-meta').innerHTML = '';
+      el('u-body').innerHTML = '';
+      el('u-compare-text').textContent = '';
+      el('u-compare-deltas').innerHTML = '';
+      return;
+    }
+
+    // 판정 배지
+    verdict.className = 'verdict';
+    var boundText;
+    if (res.bound === 'lower') {
+      verdict.textContent = res.inverted
+        ? '하한액 적용 · 상한(' + fmt(res.upper) + '원)보다 하한이 높아요'
+        : '하한액 적용 · 1일 ' + fmt(res.daily) + '원';
+      boundText = res.inverted
+        ? '현행 상한 ' + fmt(res.upper) + '원 < 하한 ' + fmt(res.lower) + '원 → 제46조 제2항에 따라 하한액'
+        : '60% 금액(' + fmt(res.calc60) + '원)보다 하한액이 높아 하한 적용';
+    } else if (res.bound === 'upper') {
+      verdict.textContent = '상한액 적용 · 1일 ' + fmt(res.daily) + '원';
+      verdict.className = 'verdict std';
+      boundText = '기초일액 상한 ' + fmt(res.baseCap) + '원 도달 → 상한액 적용';
+    } else {
+      verdict.textContent = '내 평균임금의 60% 적용 · 1일 ' + fmt(res.daily) + '원';
+      boundText = '상·하한 사이 — 1일 평균임금의 60%';
+    }
+
+    big.innerHTML = fmt(res.total) + '원<small>세전</small>';
+    sub.textContent = '1일 구직급여 ' + won(res.daily) + ' × 소정급여일수 ' + fmt(res.benefitDays) + '일 (약 ' + (Math.round(res.benefitDays / 30 * 10) / 10) + '개월)';
+
+    var insText = (res.insYears > 0 ? res.insYears + '년 ' : '') + res.insMonthsPart + '개월';
+    var inputYear = parseInt(String(el('u-leave').value || '').slice(0, 4), 10) || res.year;
+    var offYear = inputYear !== res.year;
+    var yearNote = offYear ? inputYear + '년 이직자 · ' + res.year + '년 확정 기준 적용' : res.year + '년 이직자 기준';
+    el('u-meta').innerHTML =
+      '<span class="pill">만 ' + res.age + '세 · ' + (res.senior ? '50세 이상·장애인 기준' : '50세 미만 기준') + '</span>' +
+      '<span class="pill">가입기간 ' + insText + '</span>' +
+      '<span class="pill gold">' + res.year + '년 최저임금 ' + fmt(res.minWage) + '원 · 1일 소정 ' + res.dailyHours + '시간</span>' +
+      (offYear ? '<span class="pill gold">' + inputYear + '년 기준은 아직 미확정 — 최신 확정 기준(' + res.year + '년)으로 계산</span>' : '');
+
+    var rows = [
+      ['이직일', dotDate(res.leaveDate), yearNote],
+      ['1일 평균임금', fmt(res.avgWage) + '원', '월평균 ' + fmt(res.monthlyPay) + '원 × 3개월 ÷ ' + res.threeMonthDays + '일 (' + dotDate(res.periodStart) + '~' + dotDate(res.periodEnd) + ')'],
+      ['평균임금의 60%', fmt(res.calc60) + '원', '기초일액 ' + fmt(res.baseDaily) + '원 × 60%' + (res.avgWage > res.baseCap ? ' · 기초일액 상한 ' + fmt(res.baseCap) + '원 적용' : '')],
+      ['1일 상한액', fmt(res.upper) + '원', '기초일액 상한 ' + fmt(res.baseCap) + '원 × 60% (현행 시행령)'],
+      ['1일 하한액', fmt(res.lower) + '원', '최저임금 ' + fmt(res.minWage) + '원 × ' + res.dailyHours + '시간 × 80%'],
+      ['적용 1일 구직급여', fmt(res.daily) + '원', boundText],
+      ['소정급여일수', fmt(res.benefitDays) + '일', (res.senior ? '50세 이상 또는 장애인' : '50세 미만') + ' · 가입기간 ' + insText]
+    ];
+    var body = '';
+    for (var i = 0; i < rows.length; i++) {
+      body += '<tr><th scope="row">' + rows[i][0] + '</th><td>' + rows[i][1] + '</td><td>' + rows[i][2] + '</td></tr>';
+    }
+    body += '<tr><th scope="row" class="total">총 예상 수령액 (세전)</th><td class="total">' + fmt(res.total) + '원</td><td>1일 구직급여 × 소정급여일수 ' + fmt(res.benefitDays) + '일</td></tr>';
+    el('u-body').innerHTML = body;
+
+    // 2026 vs 2027 비교
+    var b26 = window.SMRetire.benefitFor(res.avgWage, res.dailyHours, 2026);
+    var b27 = window.SMRetire.benefitFor(res.avgWage, res.dailyHours, 2027);
+    var titleEl = el('u-compare-title');
+    var textEl = el('u-compare-text');
+    var deltasEl = el('u-compare-deltas');
+
+    if (res.year === 2026) {
+      titleEl.textContent = '이직일이 2027년으로 넘어가면?';
+      textEl.textContent = '같은 급여라도 이직일이 2027년 1월 1일 이후가 되면 2027년 최저임금 10,700원이 적용돼 하한액이 68,480원(8시간 기준)으로 오릅니다. 현행 시행령 상한액 68,100원보다 하한액이 380원 높아 역전되므로, 이 계산에서는 하루 ' + fmt(b26.daily) + '원 → ' + fmt(b27.daily) + '원으로 바뀝니다.';
+    } else {
+      titleEl.textContent = '2026년에 이직했다면?';
+      textEl.textContent = '2027년 이직 기준입니다. 2027년 하한액 68,480원(최저임금 10,700원 × 8시간 × 80%)이 현행 시행령 상한액 68,100원보다 높아, 8시간 근로자는 퇴직 전 급여와 관계없이 하한액을 받습니다. 2026년 이직 기준으로는 하루 ' + fmt(b26.daily) + '원이었습니다.';
+    }
+    var dDaily = b27.daily - b26.daily;
+    var dTotal = dDaily * res.benefitDays;
+    var chips = '<span class="delta plain">2026년 이직 1일 ' + fmt(b26.daily) + '원</span>' +
+      '<span class="delta plain">2027년 이직 1일 ' + fmt(b27.daily) + '원</span>' +
+      '<span class="delta ' + (dDaily >= 0 ? 'good' : 'bad') + '">1일 차이 ' + (dDaily >= 0 ? '+' : '−') + fmt(Math.abs(dDaily)) + '원</span>' +
+      '<span class="delta ' + (dTotal >= 0 ? 'good' : 'bad') + '">' + fmt(res.benefitDays) + '일 기준 ' + (dTotal >= 0 ? '+' : '−') + fmt(Math.abs(dTotal)) + '원</span>';
+    if (res.year === 2027) {
+      chips += '<span class="delta plain">2027년 상한액 개정안 70,568원(공포 전)</span>';
+    }
+    deltasEl.innerHTML = chips;
+  }
+
+  /* ---------- 초기화 ---------- */
+  function init() {
+    ['r-pay3m', 'r-bonus', 'r-leavepay', 'r-ordinary'].forEach(function (id) {
+      el(id).addEventListener('input', function () { formatInput(el(id)); renderRetire(); });
+    });
+    ['r-hire', 'r-leave'].forEach(function (id) {
+      el(id).addEventListener('input', renderRetire);
+      el(id).addEventListener('change', renderRetire);
+    });
+
+    el('u-pay').addEventListener('input', function () { formatInput(el('u-pay')); renderUnemp(); });
+    ['u-age', 'u-years', 'u-months', 'u-hours'].forEach(function (id) {
+      el(id).addEventListener('input', renderUnemp);
+      el(id).addEventListener('change', renderUnemp);
+    });
+    el('u-leave').addEventListener('input', renderUnemp);
+    el('u-leave').addEventListener('change', renderUnemp);
+    el('u-disabled').addEventListener('change', renderUnemp);
+
+    renderRetire();
+    renderUnemp();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+</body>
+</html>

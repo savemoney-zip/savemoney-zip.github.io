@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://rlawlsah9445-star.github.io/sitemap.xml
